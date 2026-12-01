@@ -33,9 +33,6 @@
 
 </div>
 
-<div alng="cnter">
-![GitHub Followers](https://img.shields.io/github/followers/prakashprajapat2008?label=Followers&style=for-the-badge&logo=github&color=blue)
-</div>
 
 # 💫 ABOUT ME
 
