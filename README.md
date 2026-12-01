@@ -33,6 +33,7 @@
 
 </div>
 
+![Followers](https://img.shields.io/github/followers/prakashprajapat2008?style=for-the-badge)
 
 # 💫 ABOUT ME
 
