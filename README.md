@@ -6,7 +6,7 @@
 
 <img align="left" src="https://i.ibb.co/sy0fkmK/sakura-flower.gif" width="8%">
 
-<img align="Right" src="https://i.ibb.co/sy0fkmK/sakura-flower.gif" width="8%">
+<img align="right" src="https://i.ibb.co/sy0fkmK/sakura-flower.gif" width="8%">
 
 <div align="center">
 
