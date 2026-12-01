@@ -42,7 +42,7 @@
  ╚══╝╚══╝ ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝
 </pre>
 
-<img src="YOUR_IMAGE_LINK" width="600" height="180">
+<img src="YOUR_IMAGE_LINK" width="600" height="180" margin-left: 100;>
 
 
 # 💫 ABOUT ME
