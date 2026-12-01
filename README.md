@@ -12,7 +12,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Grey+Qo&size=50&pause=1000&width=700&color=EBA60E&center=true&vCenter=true&height=70&lines=Hii+There%2C+I'm+PRAKASH+PRAJAPAT+😊" alt="Typing SVG" />
 
-# Hi there! 👋 I'm a B.Tech CSE (AI) student passionate about software development, artificial intelligence, and building real-world projects. - 🎓 B.Tech
+# 💫💻Hi there! 👋 I'm a B.Tech CSE (AI) student💫 💻
 
 # KAMDHENU NAGAUTR
 
