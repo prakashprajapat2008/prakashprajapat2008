@@ -28,6 +28,7 @@
 <br clear="both">
 
 ---
+
 <div align="center">
 
 ![Snake Animation](https://raw.githubusercontent.com/prakashprajapat2008/prakashprajapat2008/output/github-contribution-grid-snake.svg)
