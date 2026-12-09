@@ -28,6 +28,16 @@
 
 <br clear="both">
 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hey+I'm+Prakash+Prajapat;Python+Learner;Web+Development+Enthusiast;Learning+%7C+Building+%7C+Growing" />
+</p>
+
+<!-- <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=ASHOK%20KHOJA&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%20%7C%20Innovate&descAlignY=65" width="100%" />
+</p> -->
+
+
 ---
 
 <div align="center">
