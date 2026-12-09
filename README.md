@@ -18,9 +18,11 @@
 # KAMDHENU NAGAUR 
 
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=26&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=900&lines=⚡+WELCOME+TO+MY+CYBER+WORLD+⚡;💻+FUTURE+SOFTWARE+ENGINEER;🌐+WEB+DEVELOPER+IN+PROGRESS;🐍+PYTHON+LEARNER;🚀+BUILDING+THE+FUTURE+WITH+CODE" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=PRAKASH%20PRAJAPAT&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%20%7C%20Innovate&descAlignY=65" width="100%" />
+</p>
 
-<br><br>
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=prakashprajapat2008&label=PROFILE+VISITORS&color=FFD700&style=for-the-badge" />
 
@@ -30,9 +32,9 @@
 
 
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=PRAKASH%20PRAJAPAT&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%20%7C%20Innovate&descAlignY=65" width="100%" />
-</p>
+</p> -->
 
 
 ---
