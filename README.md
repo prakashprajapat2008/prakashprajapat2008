@@ -17,7 +17,6 @@
 
 # KAMDHENU NAGAUR 
 
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=PRAKASH%20PRAJAPAT&fontSize=45&fontColor=ffffff&animation=fadeIn&section=header&desc=Code%20%7C%20Create%20%7C%20Innovate&descAlignY=65" width="100%" />
 </p>
